@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    swapline: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    swapline: "0xf36828d7A2f25aDCdfeB08CE29141Df5FA728652" as `0x${string}` | "",
+    feeVault: "0x109520880F59e7768B174e77286F42c0673EBD66" as `0x${string}` | "",
     /** The $SWAP token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block the router was deployed at (for reading its swap history). */
-  deployBlock: 0,
+  deployBlock: 15447228,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {
