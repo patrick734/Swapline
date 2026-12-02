@@ -14,7 +14,7 @@ export const SITE = {
     swapline: "0xf36828d7A2f25aDCdfeB08CE29141Df5FA728652" as `0x${string}` | "",
     feeVault: "0x109520880F59e7768B174e77286F42c0673EBD66" as `0x${string}` | "",
     /** The $SWAP token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0xb3ff1cba0aba03db3e6ba8f773d280d4370e182e" as `0x${string}` | "",
   },
   /** Block the router was deployed at (for reading its swap history). */
   deployBlock: 15447228,
